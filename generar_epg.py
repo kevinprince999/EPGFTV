@@ -6,7 +6,8 @@ Genera una guía EPG (XMLTV) solo con los canales de canales.txt.
 2. Empareja cada canal tuyo con un canal de esas guías (por nombre,
    por indicativo de estación tipo WABC/KTRK, o por alias.txt).
 3. Escribe public/guide.xml.gz y public/guide.xml con IDs fijos,
-   más reporte.txt con los canales encontrados y los que faltan.
+   reporte.txt con los canales encontrados y los que faltan,
+   y public/disponibles.txt con todos los canales de las fuentes.
 
 Solo usa la biblioteca estándar de Python 3.
 """
@@ -26,7 +27,11 @@ DIAS = int(os.environ.get("EPG_DIAS", "3"))          # días de programación
 UMBRAL = float(os.environ.get("EPG_UMBRAL", "0.90"))  # parecido mínimo de nombres
 SALIDA = os.path.join(BASE, "public")
 
-QUITAR = r"\b(hd|fhd|uhd|sd|lq|4k|h|tv|television|televisión|channel|canal|network|east|este|latam|latino|america|américa|internacional|int|us|usa|mx|mexico|méxico|op\d)\b"
+QUITAR = r"\b(hd|fhd|uhd|sd|lq|4k|h|tv|television|televisión|channel|canal|network|east|este|latam|latino|america|américa|internacional|int|us|usa|mx|mexico|méxico|arg|argentina|col|colombia|op\d)\b"
+
+# Si el nombre trae el país, se busca primero en la guía de ese país.
+PAISES = {"mx": "MX1", "mexico": "MX1", "arg": "AR1", "argentina": "AR1", "col": "CO1",
+          "colombia": "CO1", "chile": "CL1", "peru": "PE1", "ecuador": "EC1", "uy": "UY1"}
 
 
 def leer_lista(nombre):
@@ -51,13 +56,17 @@ def normalizar(t, fuerte=False):
 
 
 def crear_id(nombre):
-    return re.sub(r"[^A-Za-z0-9]+", ".", sin_acentos(nombre)).strip(".") + ".epg"
+    t = sin_acentos(nombre).replace("+", " Plus ")
+    return re.sub(r"[^A-Za-z0-9]+", ".", t).strip(".") + ".epg"
+
+
+NO_INDICATIVO = {"WEST", "KIDS", "WILD", "WORLD", "WAPA", "WIN", "WE", "KANAL", "WBFS", "WAVE"}
 
 
 def indicativo(nombre):
     """Indicativo de estación de USA (WABC, KTRK, KCAL...)."""
     for m in re.findall(r"\b([KW][A-Z]{2,3})(?:-?(?:DT|TV|CD|LD))?\b", nombre):
-        if m not in {"WEST", "KIDS", "WILD", "WORLD", "WAPA", "WIN", "WE", "KANAL", "WBFS"}:
+        if m not in NO_INDICATIVO or m == "WAVE" and "NBC" in nombre:
             return m
     return None
 
@@ -99,6 +108,24 @@ def leer_canales_fuente(datos):
     return canales
 
 
+def leer_hora(t):
+    m = re.match(r"(\d{14})\s*([+-]\d{4})?", t or "")
+    if not m:
+        return None, None
+    off = m.group(2) or "+0000"
+    tz = dt.timezone((1 if off[0] == "+" else -1) * dt.timedelta(hours=int(off[1:3]), minutes=int(off[3:5])))
+    return dt.datetime.strptime(m.group(1), "%Y%m%d%H%M%S").replace(tzinfo=tz), off
+
+
+def mover_hora(t, horas):
+    d, off = leer_hora(t)
+    return (d + dt.timedelta(hours=horas)).strftime("%Y%m%d%H%M%S") + " " + off if d else t
+
+
+def codigo_fuente(url):
+    return re.sub(r"^.*epg_ripper_|\.xml(\.gz)?$", "", url).replace("http://i.mjh.nz/", "")
+
+
 def main():
     mios = leer_lista("canales.txt")
     fuentes = leer_lista("fuentes.txt")
@@ -111,7 +138,8 @@ def main():
         sys.exit("Faltan canales.txt o fuentes.txt")
 
     print(f"{len(mios)} canales, {len(fuentes)} fuentes")
-    datos_fuentes, indice = [], []  # indice: (fuente, id, nombre_norm, nombre_fuerte, nombres)
+    codigos = [codigo_fuente(u) for u in fuentes]
+    datos_fuentes, indice, disponibles = [], [], []
     for i, url in enumerate(fuentes):
         try:
             datos = descargar(url)
@@ -121,8 +149,11 @@ def main():
             continue
         datos_fuentes.append(datos)
         for cid, info in leer_canales_fuente(datos).items():
+            disponibles.append(f"{codigos[i]} | {cid} | {' / '.join(info['nombres'])}")
             for n in info["nombres"] + [cid]:
-                indice.append((i, cid, normalizar(n), normalizar(n, True), info))
+                variantes = {n, re.sub(r"^canal[ .]+", "", n, flags=re.I)}  # "Canal.Canal.5.mx" -> "Canal.5.mx"
+                for v in variantes:
+                    indice.append((i, cid, normalizar(v), normalizar(v, True), info))
 
     # Índices por fuente: se busca fuente por fuente, en el orden de fuentes.txt,
     # así una coincidencia en México/Latinoamérica siempre gana a USA o España.
@@ -134,8 +165,11 @@ def main():
         if e[3]:
             d["fuerte"].setdefault(e[3], e)
             d["orden"].setdefault(" ".join(sorted(e[3].split())), e)
-        for tok in re.findall(r"\b([kw][a-z]{2,3})\b", e[2]):
-            d["cs"].setdefault(tok, e)
+        for tok in set(re.findall(r"\b([kw][a-z]{2,3})\b", e[2])):
+            # se prefiere la señal principal (WXTV-DT) sobre subcanales (WXTV-DT2)
+            prio = 0 if re.match(rf"^{tok}(-?(dt|tv|cd|ld))?\.", e[1].lower()) else 1
+            if tok not in d["cs"] or prio < d["cs"][tok][0]:
+                d["cs"][tok] = (prio, e)
         por_id.setdefault(e[1].lower(), e)
     for d in fuentes_idx:
         d["claves"] = [k for k in d["fuerte"] if len(k) >= 3 and re.search("[a-z]", k)]
@@ -144,15 +178,26 @@ def main():
         for k, v in d["norm"].items():
             todos_norm.setdefault(k, v)
 
+    def buscar_cs(cs):
+        mejor = None
+        for d in fuentes_idx:
+            x = d["cs"].get(cs.lower())
+            if x and (mejor is None or x[0] < mejor[0]):
+                mejor = x
+        return mejor[1] if mejor else None
+
     def buscar_en(d, nombre):
         e = d["norm"].get(normalizar(nombre))
         if e:
             return e, "exacto"
         cs = indicativo(nombre)
         if cs and cs.lower() in d["cs"]:
-            return d["cs"][cs.lower()], f"indicativo {cs}"
+            return d["cs"][cs.lower()][1], f"indicativo {cs}"
         f = normalizar(nombre, True)
-        if f and len(f) >= 3 and re.search("[a-z]", f):
+        candidatos = [f] + ([f[:-2]] if f.endswith(" 1") else [])  # "ESPN 1 MX" -> "espn"
+        for f in candidatos:
+            if not (f and len(f) >= 3 and re.search("[a-z]", f)):
+                continue
             e = d["fuerte"].get(f)
             if e:
                 return e, "nombre"
@@ -167,10 +212,17 @@ def main():
 
     emparejados, faltan = {}, []
     for nombre in mios:
-        e, como = None, ""
+        e, como, horas = None, "", 0
+        buscar = nombre
+        m = re.search(r"\s+-\s*(\d+)\s*HRS?$", nombre, re.I)  # "LAS ESTRELLAS -1 HRS"
+        if m:
+            horas = int(m.group(1))
+            buscar = nombre[: m.start()]
         a = alias.get(nombre.lower())
         if a:
-            e = por_id.get(a.lower()) or todos_norm.get(normalizar(a))
+            if re.fullmatch(r"[KW][A-Z]{2,3}", a):
+                e = buscar_cs(a)
+            e = e or por_id.get(a.lower()) or todos_norm.get(normalizar(a))
             if not e:
                 for d in fuentes_idx:
                     e = d["fuerte"].get(normalizar(a, True))
@@ -178,37 +230,54 @@ def main():
                         break
             como = "alias"
         else:
-            for d in fuentes_idx:
-                e, como = buscar_en(d, nombre)
+            orden = list(range(len(fuentes)))
+            for tok in normalizar(buscar).split():
+                if tok in PAISES and PAISES[tok] in codigos:
+                    p = codigos.index(PAISES[tok])
+                    orden.remove(p)
+                    orden.insert(0, p)
+                    break
+            for i in orden:
+                e, como = buscar_en(fuentes_idx[i], buscar)
                 if e:
                     break
         if e:
-            emparejados[nombre] = (e, como)
+            if horas:
+                como += f", +{horas} h"
+            emparejados[nombre] = (e, como, horas)
         else:
             faltan.append(nombre)
 
-    # Qué ID de origen alimenta qué IDs míos (uno de origen puede servir a varios)
-    destino = {}
-    for nombre, (e, _) in emparejados.items():
-        destino.setdefault((e[0], e[1]), []).append(nombre)
+    # IDs únicos: si dos canales tuyos dan el mismo ID y vienen del mismo canal
+    # de origen, se escribe una sola vez; si vienen de otro, se numera.
+    ids, usados = {}, {}
+    for nombre, (e, _, horas) in emparejados.items():
+        base = crear_id(nombre)
+        clave = (e[0], e[1], horas)
+        cid, n = base, 2
+        while cid in usados and usados[cid] != clave:
+            cid = base[:-4] + f".{n}.epg"
+            n += 1
+        usados[cid] = clave
+        ids[nombre] = cid
+
+    destino = {}  # (fuente, id origen) -> [(id mío, horas)]
+    for nombre, (e, _, horas) in emparejados.items():
+        par = (ids[nombre], horas)
+        lista = destino.setdefault((e[0], e[1]), [])
+        if par not in lista:
+            lista.append(par)
 
     ahora = dt.datetime.now(dt.timezone.utc)
     desde, hasta = ahora - dt.timedelta(hours=6), ahora + dt.timedelta(days=DIAS)
 
-    def en_rango(t):
-        try:
-            m = re.match(r"(\d{14})\s*([+-]\d{4})?", t or "")
-            d = dt.datetime.strptime(m.group(1), "%Y%m%d%H%M%S")
-            off = m.group(2) or "+0000"
-            delta = dt.timedelta(hours=int(off[1:3]), minutes=int(off[3:5]))
-            d = d.replace(tzinfo=dt.timezone.utc) - (delta if off[0] == "+" else -delta)
-            return d
-        except Exception:
-            return None
-
     tv = ET.Element("tv", {"generator-info-name": "epg-xui"})
-    for nombre, (e, _) in emparejados.items():
-        ch = ET.SubElement(tv, "channel", {"id": crear_id(nombre)})
+    escritos = set()
+    for nombre, (e, _, _) in emparejados.items():
+        if ids[nombre] in escritos:
+            continue
+        escritos.add(ids[nombre])
+        ch = ET.SubElement(tv, "channel", {"id": ids[nombre]})
         ET.SubElement(ch, "display-name").text = nombre
         if e[4]["icono"]:
             ET.SubElement(ch, "icon", {"src": e[4]["icono"]})
@@ -222,13 +291,21 @@ def main():
                 if el.tag == "channel":
                     el.clear()
                 continue
-            nombres = destino.get((i, el.get("channel")))
-            if nombres:
-                ini, fin = en_rango(el.get("start")), en_rango(el.get("stop"))
-                if ini and fin and fin > desde and ini < hasta:
-                    for n in nombres:
+            pares = destino.get((i, el.get("channel")))
+            if pares:
+                for cid, horas in pares:
+                    ini = leer_hora(el.get("start"))[0]
+                    fin = leer_hora(el.get("stop"))[0]
+                    if not (ini and fin):
+                        continue
+                    ini += dt.timedelta(hours=horas)
+                    fin += dt.timedelta(hours=horas)
+                    if fin > desde and ini < hasta:
                         p = ET.fromstring(ET.tostring(el))
-                        p.set("channel", crear_id(n))
+                        p.set("channel", cid)
+                        if horas:
+                            p.set("start", mover_hora(el.get("start"), horas))
+                            p.set("stop", mover_hora(el.get("stop"), horas))
                         tv.append(p)
                         total += 1
             el.clear()
@@ -239,6 +316,8 @@ def main():
         f.write(xml)
     with gzip.open(os.path.join(SALIDA, "guide.xml.gz"), "wb") as f:
         f.write(xml)
+    with open(os.path.join(SALIDA, "disponibles.txt"), "w", encoding="utf-8") as f:
+        f.write("# fuente | ID del canal en la fuente | nombres\n" + "\n".join(disponibles) + "\n")
 
     lineas = [
         f"Generado: {ahora:%Y-%m-%d %H:%M} UTC",
@@ -246,15 +325,15 @@ def main():
         "",
         "== CON GUÍA (tu canal -> ID para XUI  <=  canal de la fuente [cómo]) ==",
     ]
-    for nombre, (e, como) in sorted(emparejados.items()):
-        origen = re.sub(r"^.*epg_ripper_|\.xml(\.gz)?$", "", fuentes[e[0]])
-        lineas.append(f"{nombre} -> {crear_id(nombre)}  <=  {e[1]} ({origen}) [{como}]")
+    for nombre, (e, como, _) in sorted(emparejados.items()):
+        lineas.append(f"{nombre} -> {ids[nombre]}  <=  {e[1]} ({codigos[e[0]]}) [{como}]")
     lineas += ["", f"== SIN GUÍA ({len(faltan)}) ==", *sorted(faltan)]
     with open(os.path.join(BASE, "reporte.txt"), "w", encoding="utf-8") as f:
         f.write("\n".join(lineas) + "\n")
     with open(os.path.join(SALIDA, "index.html"), "w", encoding="utf-8") as f:
         f.write('<meta charset="utf-8"><h1>EPG para XUI</h1>'
-                '<p><a href="guide.xml.gz">guide.xml.gz</a> | <a href="guide.xml">guide.xml</a></p>'
+                '<p><a href="guide.xml.gz">guide.xml.gz</a> | <a href="guide.xml">guide.xml</a>'
+                ' | <a href="disponibles.txt">canales disponibles en las fuentes</a></p>'
                 f"<pre>{chr(10).join(lineas[:2])}</pre>")
     print("\n".join(lineas[:2]))
 
