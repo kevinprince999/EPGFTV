@@ -1,0 +1,6 @@
+# Correcciones manuales, para cuando un canal no se empareja solo o se empareja mal.
+# Formato:   Nombre exacto en canales.txt = ID o nombre del canal en la fuente
+# El ID de la fuente lo ves en reporte.txt o abriendo la guía de la fuente.
+# Ejemplos (quita el # para activarlos):
+# CANAL 5 = Canal.5.mx
+# ESPN 1 MX = ESPN.mx
