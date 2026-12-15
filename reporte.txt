@@ -1,5 +1,5 @@
-Generado: 2026-12-15 19:44 UTC
-Canales con guía: 611 de 968  |  Programas: 39253
+Generado: 2026-12-15 19:51 UTC
+Canales con guía: 637 de 968  |  Programas: 40353
 
 == CON GUÍA (tu canal -> ID para XUI  <=  canal de la fuente [cómo]) ==
 5 STARMAX -> 5.STARMAX.epg  <=  5.StarMAX.HD.East.us2 (US2) [nombre]
@@ -25,6 +25,7 @@ ABC KSAT - San Antonio -> ABC.KSAT.San.Antonio.epg  <=  KSAT-DT.us_locals1 (US_L
 ABC KTUL Tulsa -> ABC.KTUL.Tulsa.epg  <=  KTUL-DT.us_locals1 (US_LOCALS1) [indicativo KTUL]
 ABC KVUE - AUSTIN -> ABC.KVUE.AUSTIN.epg  <=  KVUE-DT.us_locals1 (US_LOCALS1) [indicativo KVUE]
 ABC Las Vegas - KTNV -> ABC.Las.Vegas.KTNV.epg  <=  KTNV-DT.us_locals1 (US_LOCALS1) [indicativo KTNV]
+ABC News -> ABC.News.epg  <=  ABC.News.Live.us2 (US2) [alias]
 ABC Seattle - KOMO 4 -> ABC.Seattle.KOMO.4.epg  <=  KOMO-DT.us_locals1 (US_LOCALS1) [indicativo KOMO]
 ABC WEWS - Cleveland -> ABC.WEWS.Cleveland.epg  <=  WEWS-DT.us_locals1 (US_LOCALS1) [indicativo WEWS]
 ABC WFAA Dallas -> ABC.WFAA.Dallas.epg  <=  WFAA-DT.us_locals1 (US_LOCALS1) [indicativo WFAA]
@@ -62,19 +63,24 @@ American Heroes Channel -> American.Heroes.Channel.epg  <=  American.Heroes.Chan
 Aspire TV -> Aspire.TV.epg  <=  ASPiRE.HD.us2 (US2) [nombre]
 Atreseries -> Atreseries.epg  <=  Canal.Atreseries.(Internacional).mx (MX1) [nombre]
 AyM SPORTS -> AyM.SPORTS.epg  <=  Canal.AYM.Sports.mx (MX1) [exacto]
+BABY FIRST -> BABY.FIRST.epg  <=  Canal.BabyFirst.TV.mx (MX1) [alias]
 BABY TV -> BABY.TV.epg  <=  BABY.TV.co (CO1) [exacto]
 BANDAMAX -> BANDAMAX.epg  <=  Canal.Bandamax.mx (MX1) [exacto]
 BBC NEWS -> BBC.NEWS.epg  <=  BBC.NEWS..uy (UY1) [exacto]
 BEIN SPORTS XTRA ñ -> BEIN.SPORTS.XTRA.n.epg  <=  US2700004DX (SamsungTVPlus/us) [exacto]
+BEIN SPORTS Ñ -> BEIN.SPORTS.N.epg  <=  beIN.Sports.En.Español.HD.us2 (US2) [alias]
 BET -> BET.epg  <=  BET.HD.us2 (US2) [nombre]
 BET HER -> BET.HER.epg  <=  BET.Her.us2 (US2) [exacto]
 BET JAMS -> BET.JAMS.epg  <=  Canal.BET.Jams.sv (SV1) [exacto]
 BOOMERANG -> BOOMERANG.epg  <=  Boomerang.us2 (US2) [exacto]
 BRAVO -> BRAVO.epg  <=  Bravo.HD.us2 (US2) [nombre]
+BTN -> BTN.epg  <=  Big.Ten.Network.HD.us2 (US2) [alias]
 Bloomberg TV -> Bloomberg.TV.epg  <=  Canal.Bloomberg.mx (MX1) [nombre]
 Bounce TV -> Bounce.TV.epg  <=  Bounce.TV.us2 (US2) [exacto]
+C-SPAN -> C.SPAN.epg  <=  CSPAN.us2 (US2) [alias]
 C5N -> C5N.epg  <=  C5N..uy (UY1) [exacto]
 CANAL 11 -> CANAL.11.epg  <=  Canal.11.de.México.mx (MX1) [alias]
+CANAL 22.1 -> CANAL.22.1.epg  <=  Canal.22.de.México.mx (MX1) [alias]
 CANAL 4 GDL -> CANAL.4.GDL.epg  <=  Canal.4.de.Guadalajara.(México).sv (SV1) [alias]
 CANAL 4 MTY -> CANAL.4.MTY.epg  <=  Canal.4.de.Monterrey.(XEFB-TDT).sv (SV1) [alias]
 CANAL 4 REPRETEL -> CANAL.4.REPRETEL.epg  <=  Canal.4.de.Costa.Rica.sv (SV1) [alias]
@@ -112,6 +118,7 @@ CBS KMOV 4 Missouri -> CBS.KMOV.4.Missouri.epg  <=  KMOV-DT.us_locals1 (US_LOCAL
 CBS KOTV 6 Tulsa -> CBS.KOTV.6.Tulsa.epg  <=  KOTV-LD.us_locals1 (US_LOCALS1) [indicativo KOTV]
 CBS KOVR Sacramento -> CBS.KOVR.Sacramento.epg  <=  KOVR-DT.us_locals1 (US_LOCALS1) [indicativo KOVR]
 CBS Las Vegas - KLAS -> CBS.Las.Vegas.KLAS.epg  <=  KLAS-DT.us_locals1 (US_LOCALS1) [indicativo KLAS]
+CBS News -> CBS.News.epg  <=  plex.tv.CBS.News.24/7.plex (PLEX1) [alias]
 CBS News - New York -> CBS.News.New.York.epg  <=  41d5a59655975c379aff0ea4c729313e (Roku/all) [exacto]
 CBS News 6 WKMG Orlando -> CBS.News.6.WKMG.Orlando.epg  <=  WKMG-DT.us_locals1 (US_LOCALS1) [indicativo WKMG]
 CBS SPORTS NETWORK -> CBS.SPORTS.NETWORK.epg  <=  CBS.Sports.Network.HD.us2 (US2) [nombre]
@@ -331,6 +338,7 @@ HBO MUNDI -> HBO.MUNDI.epg  <=  Canal.HBO.Mundi.mx (MX1) [exacto]
 HBO POP -> HBO.POP.epg  <=  Canal.HBO.Pop.mx (MX1) [exacto]
 HBO SIGNATURE -> HBO.SIGNATURE.epg  <=  HBO.SIGNATURE.HD..uy (UY1) [nombre]
 HBO XTREME -> HBO.XTREME.epg  <=  Canal.HBO.Xtreme.mx (MX1) [exacto]
+HERALDO TV -> HERALDO.TV.epg  <=  Canal.El.Heraldo.TV.(México).mx (MX1) [alias]
 HGTV -> HGTV.epg  <=  HGTV.co (CO1) [exacto]
 HISTORY 2 -> HISTORY.2.epg  <=  Canal.History.2.(México).mx (MX1) [nombre]
 HLN -> HLN.epg  <=  Canal.HLN.mx (MX1) [exacto]
@@ -350,12 +358,15 @@ LA RED -> LA.RED.epg  <=  LA.RED.uy (UY1) [exacto]
 LAS ESTRELLAS -> LAS.ESTRELLAS.epg  <=  Canal.2.de.México.(Canal.Las.Estrellas.-.XEW).mx (MX1) [alias]
 LAS ESTRELLAS -1 HRS -> LAS.ESTRELLAS.1.HRS.epg  <=  Canal.2.de.México.(Canal.Las.Estrellas.-.XEW).mx (MX1) [alias, +1 h]
 LAS ESTRELLAS -2 HRS -> LAS.ESTRELLAS.2.HRS.epg  <=  Canal.2.de.México.(Canal.Las.Estrellas.-.XEW).mx (MX1) [alias, +2 h]
+LATINA -> LATINA.epg  <=  LATINA.(Latina).pe (PE1) [alias]
 LIFETIME -> LIFETIME.epg  <=  Canal.Lifetime.(México).mx (MX1) [nombre]
 LIFETIME MOVIES -> LIFETIME.MOVIES.epg  <=  LMN.HD.us2 (US2) [alias]
 LN+ -> LN.Plus.epg  <=  LN+..uy (UY1) [exacto]
 LOVE NATURE -> LOVE.NATURE.epg  <=  Love.Nature.co (CO1) [exacto]
 MARIA VISION -> MARIA.VISION.epg  <=  Canal.María.Visión.mx (MX1) [exacto]
 MAROÑAS -> MARONAS.epg  <=  MAROÑAS.HD.uy (UY1) [nombre]
+MASN -> MASN.epg  <=  MASN.-.Mid.Atlantic.Sports.Network.us2 (US2) [alias]
+MASN 2 -> MASN.2.epg  <=  MASN2.-.Mid.Atlantic.Sports.Network.2.HD.us2 (US2) [alias]
 MEGA -> MEGA.epg  <=  Mega.TV.HD.us2 (US2) [nombre]
 MEGA TV -> MEGA.TV.epg  <=  Mega.TV.HD.us2 (US2) [nombre]
 MEGA TV USA -> MEGA.TV.USA.epg  <=  Mega.TV.HD.us2 (US2) [nombre]
@@ -363,7 +374,9 @@ MEGANOTICIAS -> MEGANOTICIAS.epg  <=  Canal.Meganoticias.MX.mx (MX1) [nombre]
 MEXIQUENSE -> MEXIQUENSE.epg  <=  Canal.Mexiquense.TV.mx (MX1) [nombre]
 MILENIO NOTICIAS -> MILENIO.NOTICIAS.epg  <=  Canal.Milenio.TV.mx (MX1) [alias]
 MLB NETWORK -> MLB.NETWORK.epg  <=  MLB.Network.HD.us2 (US2) [nombre]
+MOTO GP -> MOTO.GP.epg  <=  plex.tv.MotoGP.Channel.plex (PLEX1) [alias]
 MOTORVISION -> MOTORVISION.epg  <=  Motorvision.TV.distro (DISTROTV1) [nombre]
+MSG -> MSG.epg  <=  MSG.Zone.1.us2 (US2) [alias]
 MSNBC -> MSNBC.epg  <=  MSNBC.HD.us2 (US2) [nombre]
 MTV -> MTV.epg  <=  Canal.MTV.(México).mx (MX1) [nombre]
 MTV 2 -> MTV.2.epg  <=  MTV2:.Music.Television.HD.us2 (US2) [alias]
@@ -405,6 +418,7 @@ NBC WBTS 5 - Boston -> NBC.WBTS.5.Boston.epg  <=  WBTS-CD.us_locals1 (US_LOCALS1
 NBC WESH 2 Orlando -> NBC.WESH.2.Orlando.epg  <=  WESH-LD.us_locals1 (US_LOCALS1) [indicativo WESH]
 NBC WKYC 3 Cleveland -> NBC.WKYC.3.Cleveland.epg  <=  WKYC-DT.us_locals1 (US_LOCALS1) [indicativo WKYC]
 NBC WTVJD Miami 6 -> NBC.WTVJD.Miami.6.epg  <=  WTVJ-DT.us_locals1 (US_LOCALS1) [alias]
+NESN PLUS -> NESN.PLUS.epg  <=  NESN+.New.England.Sports.Network.Plus.us2 (US2) [alias]
 NEW KPOP -> NEW.KPOP.epg  <=  USAJ3000013FJ (SamsungTVPlus/us) [exacto]
 NFL NETWORK -> NFL.NETWORK.epg  <=  Canal.NFL.Network.mx (MX1) [exacto]
 NFL REDZONE -> NFL.REDZONE.epg  <=  NFL.RedZone.HD.us2 (US2) [nombre]
@@ -427,6 +441,7 @@ OUTDOOR -> OUTDOOR.epg  <=  Canal.Outdoor.Channel.HD.mx (MX1) [nombre]
 OWN -> OWN.epg  <=  Oprah.Winfrey.Network.HD.us2 (US2) [alias]
 Outside TV -> Outside.TV.epg  <=  Outside.Television.HD.us2 (US2) [nombre]
 Oxygen -> Oxygen.epg  <=  Oxygen.True.Crime.HD.us2 (US2) [alias]
+PAKA PAKA -> PAKA.PAKA.epg  <=  Canal.Pakapaka.ar (AR1) [alias]
 PANAMERICANA -> PANAMERICANA.epg  <=  Canal.Panamericana.Televisión.sv (SV1) [nombre]
 PARAGUAY TV -> PARAGUAY.TV.epg  <=  Canal.Paraguay.TV.sv (SV1) [exacto]
 PARAMOUNT US -> PARAMOUNT.US.epg  <=  Canal.Paramount.Channel.(México).mx (MX1) [nombre]
@@ -444,8 +459,10 @@ RCN NOVELAS -> RCN.NOVELAS.epg  <=  RCN.Novelas.co (CO1) [exacto]
 REAL MADRID -> REAL.MADRID.epg  <=  Canal.Real.Madrid.TV.mx (MX1) [nombre]
 REAL MADRID TV -> REAL.MADRID.TV.epg  <=  Canal.Real.Madrid.TV.mx (MX1) [exacto]
 RECORD TV -> RECORD.TV.epg  <=  RECORD..uy (UY1) [nombre]
+REDBULL TV -> REDBULL.TV.epg  <=  c5e8a74546771de365652cd053f73351 (Roku/all) [alias]
 RFD-TV -> RFD.TV.epg  <=  RFD.TV.HD.us2 (US2) [nombre]
 RPC -> RPC.epg  <=  Canal.4.de.Panamá.(RPC.TV).pa (PA1) [alias]
+RPP -> RPP.epg  <=  RPP.TV.(RPP.TV).pe (PE1) [alias]
 RTS -> RTS.epg  <=  Canal.RTS.ec (EC1) [exacto]
 Recipe.TV -> Recipe.TV.epg  <=  Recipe.TV.HD.us2 (US2) [nombre]
 Revolt -> Revolt.epg  <=  Revolt.HD.us2 (US2) [nombre]
@@ -454,6 +471,7 @@ SEC NETWORK -> SEC.NETWORK.epg  <=  SEC.Network.HD.us2 (US2) [nombre]
 SKY SPORTS 1 -> SKY.SPORTS.1.epg  <=  Canal.Sky.Sports.1.(México).mx (MX1) [nombre]
 SKY SPORTS 16 -> SKY.SPORTS.16.epg  <=  Sky.Sports.16.mx (MX1) [exacto]
 SKY SPORTS 24 -> SKY.SPORTS.24.epg  <=  Sky.Sports.24.mx (MX1) [exacto]
+SNT -> SNT.epg  <=  Canal.SNT.(Paraguay).ar (AR1) [alias]
 SONY -> SONY.epg  <=  Canal.Sony.(México).mx (MX1) [nombre]
 SONY MOVIES -> SONY.MOVIES.epg  <=  SONY.MOVIES.HD..uy (UY1) [nombre]
 SPACE -> SPACE.epg  <=  Canal.Space.(México).mx (MX1) [nombre]
@@ -481,6 +499,7 @@ Stadium -> Stadium.epg  <=  USAJ3504705A (SamsungTVPlus/us) [exacto]
 TBS -> TBS.epg  <=  TBS.HD.us2 (US2) [nombre]
 TC TELEVISION -> TC.TELEVISION.epg  <=  Canal.TC.Televisión.ec (EC1) [exacto]
 TCM -> TCM.epg  <=  Canal.TCM.(México).mx (MX1) [nombre]
+TELE MEDELLIN -> TELE.MEDELLIN.epg  <=  TELEMEDELLIN.co (CO1) [alias]
 TELEAMAZONAS -> TELEAMAZONAS.epg  <=  Canal.Teleamazonas.sv (SV1) [exacto]
 TELEANTIOQUIA -> TELEANTIOQUIA.epg  <=  Canal.Teleantioquia.ar (AR1) [exacto]
 TELECAFE -> TELECAFE.epg  <=  Telecafé.co (CO1) [exacto]
@@ -491,6 +510,7 @@ TELEFUTURO -> TELEFUTURO.epg  <=  Canal.Telefuturo.sv (SV1) [exacto]
 TELEHIT -> TELEHIT.epg  <=  Canal.Telehit.mx (MX1) [exacto]
 TELEHIT MUSICA -> TELEHIT.MUSICA.epg  <=  Canal.Telehit.Música.mx (MX1) [exacto]
 TELEHIT PLUS -> TELEHIT.PLUS.epg  <=  Canal.Telehit.Música.Plus.mx (MX1) [alias]
+TELEMETRO -> TELEMETRO.epg  <=  Canal.13.de.Panamá.(Telemetro).pa (PA1) [alias]
 TELEMUNDO 2 NUEVO MEXICO -> TELEMUNDO.2.NUEVO.MEXICO.epg  <=  KASA-DT.us_locals1 (US_LOCALS1) [alias]
 TELEMUNDO 20 UTAH -> TELEMUNDO.20.UTAH.epg  <=  KTMW-DT.us_locals1 (US_LOCALS1) [alias]
 TELEMUNDO 25 DENVER -> TELEMUNDO.25.DENVER.epg  <=  KDEN-DT.us_locals1 (US_LOCALS1) [alias]
@@ -527,7 +547,9 @@ TELESUR -> TELESUR.epg  <=  teleSUR.es (ES1) [exacto]
 TELEUNIVERSO -> TELEUNIVERSO.epg  <=  Canal.29.de.TeleUniverso.(República.Dominicana).do (DO1) [alias]
 TENNIS CHANNEL -> TENNIS.CHANNEL.epg  <=  Tennis.Channel.HD.us2 (US2) [nombre]
 THE FIGHT NETWORK -> THE.FIGHT.NETWORK.epg  <=  The.Fight.Network.ca2 (CA2) [exacto]
+THE GOLF CHANNEL -> THE.GOLF.CHANNEL.epg  <=  Canal.Golf.Channel.(Latinoamérica).mx (MX1) [alias]
 THE WEATHER CHANNEL -> THE.WEATHER.CHANNEL.epg  <=  The.Weather.Channel.HD.us2 (US2) [nombre]
+TIGO SPORTS GT -> TIGO.SPORTS.GT.epg  <=  Canal.Tigo.Sports.(Guatemala).sv (SV1) [alias]
 TL NOVELAS -> TL.NOVELAS.epg  <=  Canal.TLNovelas.(México).mx (MX1) [alias]
 TLC -> TLC.epg  <=  Canal.TLC.(México).mx (MX1) [nombre]
 TN23 -> TN23.epg  <=  Canal.TN23.sv (SV1) [exacto]
@@ -536,6 +558,7 @@ TNT -> TNT.epg  <=  Canal.TNT.(México).mx (MX1) [nombre]
 TNT NOVELAS -> TNT.NOVELAS.epg  <=  Canal.TNT.Novelas.(México).mx (MX1) [nombre]
 TNT SERIES -> TNT.SERIES.epg  <=  Canal.TNT.Series.(México).mx (MX1) [nombre]
 TOONCAST -> TOONCAST.epg  <=  Canal.Tooncast.mx (MX1) [exacto]
+TRAVEL CHANNEL -> TRAVEL.CHANNEL.epg  <=  The.Travel.Channel.HD.us2 (US2) [alias]
 TRECE -> TRECE.epg  <=  Canal.Trece.co (CO1) [exacto]
 TRU TV -> TRU.TV.epg  <=  TRU.TV.(Tru.TV).pe (PE1) [alias]
 TUDN -> TUDN.epg  <=  Canal.TUDN.(México).mx (MX1) [nombre]
@@ -544,11 +567,14 @@ TUDN US -> TUDN.US.epg  <=  Canal.TUDN.(México).mx (MX1) [nombre]
 TV CIUDAD -> TV.CIUDAD.epg  <=  TV.CIUDAD..uy (UY1) [exacto]
 TV LAND -> TV.LAND.epg  <=  TV.Land.HD.us2 (US2) [nombre]
 TV PUBLICA -> TV.PUBLICA.epg  <=  Canal.Televisión.Pública.(Argentina).ar (AR1) [nombre]
+TV UNAM -> TV.UNAM.epg  <=  Canal.TVUNAM.mx (MX1) [alias]
 TVC DEPORTES -> TVC.DEPORTES.epg  <=  Canal.TVC.Deportes.mx (MX1) [exacto]
 TVE -> TVE.epg  <=  TVE..uy (UY1) [exacto]
+TVN -> TVN.epg  <=  Canal.TVN.(Chile).cl (CL1) [alias]
 Tennis 2 -> Tennis.2.epg  <=  plex.tv.Tennis.Channel.2.plex (PLEX1) [nombre]
 The Cowboy Channel -> The.Cowboy.Channel.epg  <=  The.Cowboy.Channel.us2 (US2) [exacto]
 Trece TV -> Trece.TV.epg  <=  Canal.Trece.co (CO1) [nombre]
+TyC INTERNACIONAL -> TyC.INTERNACIONAL.epg  <=  TyC.Sports.Internacional.USA.us2 (US2) [alias]
 TyC SPORTS -> TyC.SPORTS.epg  <=  Canal.TyC.Sports.ar (AR1) [exacto]
 ULTRA CINE -> ULTRA.CINE.epg  <=  Canal.Ultra.Cine.sv (SV1) [exacto]
 UNICABLE -> UNICABLE.epg  <=  Canal.Unicable.(México).mx (MX1) [nombre]
@@ -614,12 +640,11 @@ WIPR -> WIPR.epg  <=  Canal.6.de.Puerto.Rico.(WIPR-TV).sv (SV1) [indicativo WIPR
 World Billiards -> World.Billiards.epg  <=  plex.tv.World.Billiards.TV.plex (PLEX1) [nombre]
 YES Network -> YES.Network.epg  <=  Yes.Network.us2 (US2) [exacto]
 
-== SIN GUÍA (357) ==
+== SIN GUÍA (331) ==
 8 La Marina TV
 88 STEREO
 A+ GUATE
 A+V
-ABC News
 ABC Northdakota
 ABC TV
 ABC West Virginia
@@ -633,14 +658,10 @@ AZTECA HONDURAS
 Alacantí TV
 Alcarria TV
 AxarquiaTV
-BABY FIRST
-BEIN SPORTS Ñ
 BETHEL TV
 BOLIVIA TV
 BOLIVISION
 BR | PREMIERE SPORTS 1
-BTN
-C-SPAN
 C9N
 CABLE NOTICIAS
 CADENA A
@@ -652,7 +673,6 @@ CANAL 13
 CANAL 14
 CANAL 2
 CANAL 21
-CANAL 22.1
 CANAL 26
 CANAL 26 VA+
 CANAL 28 NL
@@ -683,7 +703,6 @@ CBS 14 - Wyoming
 CBS 4 - McAllen
 CBS Newhampshire
 CBS Newjersey
-CBS News
 CBS Utah
 CBS Vermont
 CDM TV
@@ -752,7 +771,6 @@ GLOBAL
 GOLTV ECUADOR
 Globovision
 HCH
-HERALDO TV
 HI SPORTS
 HOSANNA VISION
 IMAGEN TV
@@ -761,7 +779,6 @@ JALISCO TV
 LA TELE
 LA VOZ DE MARIA
 LATIN AMERICAN SPORTS
-LATINA
 LGD TELEVISION
 LIGA 1
 LIGA 1 MAX
@@ -772,8 +789,6 @@ LiraTV
 Logos TV
 M95 Televisión Marbella
 MAS TV
-MASN
-MASN 2
 MAVTV
 MAX ANIME
 MEMORIAS CLASSIC
@@ -782,10 +797,8 @@ MEMORIAS FILM
 MEMORIAS SERIES
 MEMORIAS TOONS
 METRO TV
-MOTO GP
 MOTOR TV
 MOVISTAR PLUS
-MSG
 MSG Plus 2
 MSG Plus 3
 MTVU
@@ -813,7 +826,6 @@ NBC Sports Chicago +
 NBC Sports Networks
 NEO TV
 NESN
-NESN PLUS
 NEX TV
 NORTEvisión
 NOTICIAS PARAGUAY
@@ -829,7 +841,6 @@ OYE TV
 Onda Valencia
 One Toro
 Outermax
-PAKA PAKA
 PAT LA PAZ
 PREMIER SPORTS 4
 PREMIER SPORTS 5
@@ -846,12 +857,10 @@ RCG
 REC TV
 RED ADVENIR
 RED UNO
-REDBULL TV
 RETROX TV
 RHEMA TV
 ROMANA TV
 ROTV Valencia
-RPP
 RT NOTICIAS
 RTP BOLIVIA
 RTQ QUERETARO
@@ -868,7 +877,6 @@ SER TV
 SHOWTV VEN
 SITV Q'HUBO
 SKY SPORTS 21
-SNT
 SOLIDARIA TV
 SPORT TV 3
 STINGRAY GREATEST HITS
@@ -885,7 +893,6 @@ TD+
 TD+ 2
 TELE ANTILLAS
 TELE DOCE
-TELE MEDELLIN
 TELE REBELDE
 TELE UNO
 TELECADENA
@@ -894,7 +901,6 @@ TELECOSTA
 TELEMAR
 TELEMARTI
 TELEMAX
-TELEMETRO
 TELENORTE
 TELERADIO AMERICA
 TELERAMA
@@ -903,10 +909,8 @@ TELERITMO
 TELETRAK
 TELEVICENTRO
 TELEVISA PUEBLA
-THE GOLF CHANNEL
 TICAVISION
 TIGO SPORTS
-TIGO SPORTS GT
 TIVA TV
 TNT SPORTS
 TNT SPORTS 2
@@ -914,7 +918,6 @@ TNT SPORTS 3
 TNT SPORTS PREMIUM ARG
 TNU CANAL 5
 TODO DEPORTES
-TRAVEL CHANNEL
 TRT
 TSI
 TSV+
@@ -934,11 +937,9 @@ TV SUR CANAL 14
 TV SUR CANAL 9
 TV Ti Vejo | BR
 TV UJAT
-TV UNAM
 TVE | BR
 TVG Network
 TVMAS
-TVN
 TVN 14
 TVP CULIACAN
 TVP LOS MOCHIS
@@ -949,7 +950,6 @@ TVU
 Telearagua
 Televen
 ThrillerMax
-TyC INTERNACIONAL
 UFC FIGHT PASS
 ULTRA CLASICO
 ULTRA MEX
