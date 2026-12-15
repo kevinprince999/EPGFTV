@@ -1,0 +1,50 @@
+name: Actualizar EPG
+
+on:
+  schedule:
+    - cron: "17 5,17 * * *"   # 2 veces al día (11:17 y 23:17 hora de CDMX)
+  workflow_dispatch:          # botón "Run workflow" para correrlo a mano
+  push:
+    paths: ["canales.txt", "fuentes.txt", "alias.txt", "generar_epg.py"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: epg
+  cancel-in-progress: false
+
+jobs:
+  epg:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generar guía
+        env:
+          EPG_DIAS: "3"
+        run: python generar_epg.py
+
+      - name: Guardar reporte (mantiene activo el repositorio)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add reporte.txt
+          git commit -m "Reporte EPG $(date -u +%F' '%H:%M)" || echo "Sin cambios"
+          git push || echo "No se pudo guardar el reporte"
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - id: deploy
+        uses: actions/deploy-pages@v4
