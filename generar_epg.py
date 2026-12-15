@@ -124,42 +124,60 @@ def main():
             for n in info["nombres"] + [cid]:
                 indice.append((i, cid, normalizar(n), normalizar(n, True), info))
 
-    por_norm, por_fuerte, por_id = {}, {}, {}
-    for e in indice:  # el primero gana: el orden de fuentes.txt es la prioridad
-        por_norm.setdefault(e[2], e)
-        if e[3]:
-            por_fuerte.setdefault(e[3], e)
-        por_id.setdefault(e[1].lower(), e)
-    claves_fuertes = [k for k in por_fuerte if len(k) >= 3 and re.search("[a-z]", k)]
-    por_indicativo = {}
+    # Índices por fuente: se busca fuente por fuente, en el orden de fuentes.txt,
+    # así una coincidencia en México/Latinoamérica siempre gana a USA o España.
+    por_id = {}
+    fuentes_idx = [dict(norm={}, fuerte={}, cs={}) for _ in fuentes]
     for e in indice:
+        d = fuentes_idx[e[0]]
+        d["norm"].setdefault(e[2], e)
+        if e[3]:
+            d["fuerte"].setdefault(e[3], e)
         for tok in re.findall(r"\b([kw][a-z]{2,3})\b", e[2]):
-            por_indicativo.setdefault(tok, e)
+            d["cs"].setdefault(tok, e)
+        por_id.setdefault(e[1].lower(), e)
+    for d in fuentes_idx:
+        d["claves"] = [k for k in d["fuerte"] if len(k) >= 3 and re.search("[a-z]", k)]
+    todos_norm = {}
+    for d in fuentes_idx:
+        for k, v in d["norm"].items():
+            todos_norm.setdefault(k, v)
+
+    def buscar_en(d, nombre):
+        e = d["norm"].get(normalizar(nombre))
+        if e:
+            return e, "exacto"
+        cs = indicativo(nombre)
+        if cs and cs.lower() in d["cs"]:
+            return d["cs"][cs.lower()], f"indicativo {cs}"
+        f = normalizar(nombre, True)
+        if f and len(f) >= 3 and re.search("[a-z]", f):
+            e = d["fuerte"].get(f)
+            if e:
+                return e, "nombre"
+            if len(f) >= 5:
+                for c in difflib.get_close_matches(f, d["claves"], n=5, cutoff=UMBRAL):
+                    if casi_igual(f, c):
+                        return d["fuerte"][c], f"parecido a '{c}'"
+        return None, ""
 
     emparejados, faltan = {}, []
     for nombre in mios:
         e, como = None, ""
         a = alias.get(nombre.lower())
         if a:
-            e = por_id.get(a.lower()) or por_norm.get(normalizar(a)) or por_fuerte.get(normalizar(a, True))
+            e = por_id.get(a.lower()) or todos_norm.get(normalizar(a))
+            if not e:
+                for d in fuentes_idx:
+                    e = d["fuerte"].get(normalizar(a, True))
+                    if e:
+                        break
             como = "alias"
-        if not e:
-            e = por_norm.get(normalizar(nombre))
-            como = "exacto"
-        if not e and not a:
-            cs = indicativo(nombre)
-            if cs and cs.lower() in por_indicativo:
-                e, como = por_indicativo[cs.lower()], f"indicativo {cs}"
-        if not e and not a:
-            f = normalizar(nombre, True)
-            if f and len(f) >= 3 and re.search("[a-z]", f):
-                e = por_fuerte.get(f)
-                como = "nombre"
-                if not e and len(f) >= 5:
-                    for c in difflib.get_close_matches(f, claves_fuertes, n=5, cutoff=UMBRAL):
-                        if casi_igual(f, c):
-                            e, como = por_fuerte[c], f"parecido a '{c}'"
-                            break
+        else:
+            for d in fuentes_idx:
+                e, como = buscar_en(d, nombre)
+                if e:
+                    break
         if e:
             emparejados[nombre] = (e, como)
         else:
@@ -225,7 +243,8 @@ def main():
         "== CON GUÍA (tu canal -> ID para XUI  <=  canal de la fuente [cómo]) ==",
     ]
     for nombre, (e, como) in sorted(emparejados.items()):
-        lineas.append(f"{nombre} -> {crear_id(nombre)}  <=  {e[1]} [{como}]")
+        origen = re.sub(r"^.*epg_ripper_|\.xml(\.gz)?$", "", fuentes[e[0]])
+        lineas.append(f"{nombre} -> {crear_id(nombre)}  <=  {e[1]} ({origen}) [{como}]")
     lineas += ["", f"== SIN GUÍA ({len(faltan)}) ==", *sorted(faltan)]
     with open(os.path.join(BASE, "reporte.txt"), "w", encoding="utf-8") as f:
         f.write("\n".join(lineas) + "\n")
