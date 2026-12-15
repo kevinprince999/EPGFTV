@@ -4,3 +4,9 @@
 # Ejemplos (quita el # para activarlos):
 # CANAL 5 = Canal.5.mx
 # ESPN 1 MX = ESPN.mx
+
+# Coincidencias equivocadas detectadas en el primer reporte
+GALAVISION = sin guia
+RETROX TV = sin guia
+SPORT TV 3 = sin guia
+TELEVICENTRO = sin guia

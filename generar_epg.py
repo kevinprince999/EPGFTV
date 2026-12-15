@@ -127,12 +127,13 @@ def main():
     # Índices por fuente: se busca fuente por fuente, en el orden de fuentes.txt,
     # así una coincidencia en México/Latinoamérica siempre gana a USA o España.
     por_id = {}
-    fuentes_idx = [dict(norm={}, fuerte={}, cs={}) for _ in fuentes]
+    fuentes_idx = [dict(norm={}, fuerte={}, cs={}, orden={}) for _ in fuentes]
     for e in indice:
         d = fuentes_idx[e[0]]
         d["norm"].setdefault(e[2], e)
         if e[3]:
             d["fuerte"].setdefault(e[3], e)
+            d["orden"].setdefault(" ".join(sorted(e[3].split())), e)
         for tok in re.findall(r"\b([kw][a-z]{2,3})\b", e[2]):
             d["cs"].setdefault(tok, e)
         por_id.setdefault(e[1].lower(), e)
@@ -155,6 +156,9 @@ def main():
             e = d["fuerte"].get(f)
             if e:
                 return e, "nombre"
+            e = d["orden"].get(" ".join(sorted(f.split())))
+            if e and len(f.split()) >= 2:
+                return e, "mismas palabras"
             if len(f) >= 5:
                 for c in difflib.get_close_matches(f, d["claves"], n=5, cutoff=UMBRAL):
                     if casi_igual(f, c):
