@@ -1,5 +1,5 @@
-Generado: 2026-12-16 08:03 UTC
-Canales con guía: 637 de 968  |  Programas: 48209
+Generado: 2026-12-16 23:26 UTC
+Canales con guía: 637 de 968  |  Programas: 39168
 
 == CON GUÍA (tu canal -> ID para XUI  <=  canal de la fuente [cómo]) ==
 5 STARMAX -> 5.STARMAX.epg  <=  5.StarMAX.HD.East.us2 (US2) [nombre]
