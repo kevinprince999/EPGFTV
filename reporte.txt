@@ -1,5 +1,5 @@
-Generado: 2026-12-16 23:26 UTC
-Canales con guía: 637 de 968  |  Programas: 39168
+Generado: 2026-12-17 11:40 UTC
+Canales con guía: 637 de 968  |  Programas: 45933
 
 == CON GUÍA (tu canal -> ID para XUI  <=  canal de la fuente [cómo]) ==
 5 STARMAX -> 5.STARMAX.epg  <=  5.StarMAX.HD.East.us2 (US2) [nombre]
@@ -115,7 +115,7 @@ CBS KGMB Honolulu -> CBS.KGMB.Honolulu.epg  <=  KGMB-DT.us_locals1 (US_LOCALS1) 
 CBS KHOU 11 Houston -> CBS.KHOU.11.Houston.epg  <=  KHOU-DT.us_locals1 (US_LOCALS1) [indicativo KHOU]
 CBS KKTV 11 Colorado -> CBS.KKTV.11.Colorado.epg  <=  KKTV-DT.us_locals1 (US_LOCALS1) [indicativo KKTV]
 CBS KMOV 4 Missouri -> CBS.KMOV.4.Missouri.epg  <=  KMOV-DT.us_locals1 (US_LOCALS1) [indicativo KMOV]
-CBS KOTV 6 Tulsa -> CBS.KOTV.6.Tulsa.epg  <=  KOTV-LD.us_locals1 (US_LOCALS1) [indicativo KOTV]
+CBS KOTV 6 Tulsa -> CBS.KOTV.6.Tulsa.epg  <=  KOTV-DT.us_locals1 (US_LOCALS1) [indicativo KOTV]
 CBS KOVR Sacramento -> CBS.KOVR.Sacramento.epg  <=  KOVR-DT.us_locals1 (US_LOCALS1) [indicativo KOVR]
 CBS Las Vegas - KLAS -> CBS.Las.Vegas.KLAS.epg  <=  KLAS-DT.us_locals1 (US_LOCALS1) [indicativo KLAS]
 CBS News -> CBS.News.epg  <=  plex.tv.CBS.News.24/7.plex (PLEX1) [alias]
@@ -259,7 +259,7 @@ FOX BUSSINES -> FOX.BUSSINES.epg  <=  Fox.Business.HD.us2 (US2) [parecido a 'fox
 FOX DEPORTES -> FOX.DEPORTES.epg  <=  Canal.Fox.Deportes.sv (SV1) [exacto]
 FOX KECY - Yuma Az -> FOX.KECY.Yuma.Az.epg  <=  KECY-DT.us_locals1 (US_LOCALS1) [indicativo KECY]
 FOX KFXV-TV - McAllen -> FOX.KFXV.TV.McAllen.epg  <=  KFXV-DT.us_locals1 (US_LOCALS1) [indicativo KFXV]
-FOX KTVU San Francisco -> FOX.KTVU.San.Francisco.epg  <=  KTVU-LD.us_locals1 (US_LOCALS1) [indicativo KTVU]
+FOX KTVU San Francisco -> FOX.KTVU.San.Francisco.epg  <=  KTVU-DT.us_locals1 (US_LOCALS1) [indicativo KTVU]
 FOX NEWS -> FOX.NEWS.epg  <=  Canal.Fox.News.mx (MX1) [exacto]
 FOX SOCCER PLUS -> FOX.SOCCER.PLUS.epg  <=  Fox.Soccer.Plus.HD.us2 (US2) [nombre]
 FOX SPORTS 1 ARG -> FOX.SPORTS.1.ARG.epg  <=  Canal.Fox.Sports.(México).mx (MX1) [nombre]
@@ -415,7 +415,7 @@ NBC Sports Philadelphia -> NBC.Sports.Philadelphia.epg  <=  NBC.Sports.Philadelp
 NBC Sports Philadelphia Plus -> NBC.Sports.Philadelphia.Plus.epg  <=  NBC.Sports.Philadelphia.Plus.us2 (US2) [exacto]
 NBC WAVE Louisville -> NBC.WAVE.Louisville.epg  <=  WAVE-DT.us_locals1 (US_LOCALS1) [indicativo WAVE]
 NBC WBTS 5 - Boston -> NBC.WBTS.5.Boston.epg  <=  WBTS-CD.us_locals1 (US_LOCALS1) [indicativo WBTS]
-NBC WESH 2 Orlando -> NBC.WESH.2.Orlando.epg  <=  WESH-DT.us_locals1 (US_LOCALS1) [indicativo WESH]
+NBC WESH 2 Orlando -> NBC.WESH.2.Orlando.epg  <=  WESH-LD.us_locals1 (US_LOCALS1) [indicativo WESH]
 NBC WKYC 3 Cleveland -> NBC.WKYC.3.Cleveland.epg  <=  WKYC-DT.us_locals1 (US_LOCALS1) [indicativo WKYC]
 NBC WTVJD Miami 6 -> NBC.WTVJD.Miami.6.epg  <=  WTVJ-DT.us_locals1 (US_LOCALS1) [alias]
 NESN PLUS -> NESN.PLUS.epg  <=  NESN+.New.England.Sports.Network.Plus.us2 (US2) [alias]
@@ -594,9 +594,9 @@ UNIVERSAL PREMIERE -> UNIVERSAL.PREMIERE.epg  <=  Canal.Universal.Premiere.mx (M
 UNIVERSAL REALITY -> UNIVERSAL.REALITY.epg  <=  Canal.Universal.Reality.mx (MX1) [exacto]
 UNIVERSAL TV -> UNIVERSAL.TV.epg  <=  Canal.Universal.TV.(México).mx (MX1) [nombre]
 UNIVERSO -> UNIVERSO.epg  <=  Canal.Universo.sv (SV1) [exacto]
-UNIVISION ATLANTA -> UNIVISION.ATLANTA.epg  <=  WUVG-LD.us_locals1 (US_LOCALS1) [alias]
+UNIVISION ATLANTA -> UNIVISION.ATLANTA.epg  <=  WUVG-DT.us_locals1 (US_LOCALS1) [alias]
 UNIVISION CHICAGO -> UNIVISION.CHICAGO.epg  <=  WGBO-DT.us_locals1 (US_LOCALS1) [alias]
-UNIVISION DALLAS -> UNIVISION.DALLAS.epg  <=  KUVN-CD.us_locals1 (US_LOCALS1) [alias]
+UNIVISION DALLAS -> UNIVISION.DALLAS.epg  <=  KUVN-DT.us_locals1 (US_LOCALS1) [alias]
 UNIVISION HOUSTON -> UNIVISION.HOUSTON.epg  <=  KXLN-DT.us_locals1 (US_LOCALS1) [alias]
 UNIVISION LOS ANGELES -> UNIVISION.LOS.ANGELES.epg  <=  KMEX-DT.us_locals1 (US_LOCALS1) [alias]
 UNIVISION MCALLEN TX -> UNIVISION.MCALLEN.TX.epg  <=  KNVO-DT.us_locals1 (US_LOCALS1) [alias]
