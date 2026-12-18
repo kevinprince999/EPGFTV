@@ -1,5 +1,5 @@
-Generado: 2026-12-17 21:12 UTC
-Canales con guía: 637 de 968  |  Programas: 40015
+Generado: 2026-12-18 11:17 UTC
+Canales con guía: 637 de 968  |  Programas: 45170
 
 == CON GUÍA (tu canal -> ID para XUI  <=  canal de la fuente [cómo]) ==
 5 STARMAX -> 5.STARMAX.epg  <=  5.StarMAX.HD.East.us2 (US2) [nombre]
@@ -22,7 +22,7 @@ ABC KGTV 10 San Diego -> ABC.KGTV.10.San.Diego.epg  <=  KGTV-DT.us_locals1 (US_L
 ABC KITV 4 Honolulu -> ABC.KITV.4.Honolulu.epg  <=  KITV-DT.us_locals1 (US_LOCALS1) [indicativo KITV]
 ABC KRGV - McAllen -> ABC.KRGV.McAllen.epg  <=  KRGV-DT.us_locals1 (US_LOCALS1) [indicativo KRGV]
 ABC KSAT - San Antonio -> ABC.KSAT.San.Antonio.epg  <=  KSAT-DT.us_locals1 (US_LOCALS1) [indicativo KSAT]
-ABC KTUL Tulsa -> ABC.KTUL.Tulsa.epg  <=  KTUL-LD.us_locals1 (US_LOCALS1) [indicativo KTUL]
+ABC KTUL Tulsa -> ABC.KTUL.Tulsa.epg  <=  KTUL-DT.us_locals1 (US_LOCALS1) [indicativo KTUL]
 ABC KVUE - AUSTIN -> ABC.KVUE.AUSTIN.epg  <=  KVUE-DT.us_locals1 (US_LOCALS1) [indicativo KVUE]
 ABC Las Vegas - KTNV -> ABC.Las.Vegas.KTNV.epg  <=  KTNV-DT.us_locals1 (US_LOCALS1) [indicativo KTNV]
 ABC News -> ABC.News.epg  <=  ABC.News.Live.us2 (US2) [alias]
@@ -243,7 +243,7 @@ FOX 13 (Tampa) -> FOX.13.Tampa.epg  <=  WTVT-DT.us_locals1 (US_LOCALS1) [alias]
 FOX 25 - Boston - WFXT -> FOX.25.Boston.WFXT.epg  <=  WFXT-DT.us_locals1 (US_LOCALS1) [indicativo WFXT]
 FOX 26 KRIV Houston -> FOX.26.KRIV.Houston.epg  <=  KRIV-DT.us_locals1 (US_LOCALS1) [indicativo KRIV]
 FOX 28 Columbus -> FOX.28.Columbus.epg  <=  WTTE-DT.us_locals1 (US_LOCALS1) [alias]
-FOX 29 Philadelphia -> FOX.29.Philadelphia.epg  <=  WTXF-LD.us_locals1 (US_LOCALS1) [alias]
+FOX 29 Philadelphia -> FOX.29.Philadelphia.epg  <=  WTXF-DT.us_locals1 (US_LOCALS1) [alias]
 FOX 32 Chicago -> FOX.32.Chicago.epg  <=  WFLD-DT.us_locals1 (US_LOCALS1) [alias]
 FOX 35 WOFL Orlando -> FOX.35.WOFL.Orlando.epg  <=  WOFL-DT.us_locals1 (US_LOCALS1) [indicativo WOFL]
 FOX 40 KTXL Sacramento -> FOX.40.KTXL.Sacramento.epg  <=  KTXL-DT.us_locals1 (US_LOCALS1) [indicativo KTXL]
@@ -594,9 +594,9 @@ UNIVERSAL PREMIERE -> UNIVERSAL.PREMIERE.epg  <=  Canal.Universal.Premiere.mx (M
 UNIVERSAL REALITY -> UNIVERSAL.REALITY.epg  <=  Canal.Universal.Reality.mx (MX1) [exacto]
 UNIVERSAL TV -> UNIVERSAL.TV.epg  <=  Canal.Universal.TV.(México).mx (MX1) [nombre]
 UNIVERSO -> UNIVERSO.epg  <=  Canal.Universo.sv (SV1) [exacto]
-UNIVISION ATLANTA -> UNIVISION.ATLANTA.epg  <=  WUVG-DT.us_locals1 (US_LOCALS1) [alias]
+UNIVISION ATLANTA -> UNIVISION.ATLANTA.epg  <=  WUVG-LD.us_locals1 (US_LOCALS1) [alias]
 UNIVISION CHICAGO -> UNIVISION.CHICAGO.epg  <=  WGBO-DT.us_locals1 (US_LOCALS1) [alias]
-UNIVISION DALLAS -> UNIVISION.DALLAS.epg  <=  KUVN-DT.us_locals1 (US_LOCALS1) [alias]
+UNIVISION DALLAS -> UNIVISION.DALLAS.epg  <=  KUVN-CD.us_locals1 (US_LOCALS1) [alias]
 UNIVISION HOUSTON -> UNIVISION.HOUSTON.epg  <=  KXLN-DT.us_locals1 (US_LOCALS1) [alias]
 UNIVISION LOS ANGELES -> UNIVISION.LOS.ANGELES.epg  <=  KMEX-DT.us_locals1 (US_LOCALS1) [alias]
 UNIVISION MCALLEN TX -> UNIVISION.MCALLEN.TX.epg  <=  KNVO-DT.us_locals1 (US_LOCALS1) [alias]
