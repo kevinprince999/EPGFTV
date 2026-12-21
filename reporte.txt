@@ -1,5 +1,5 @@
-Generado: 2026-12-20 20:34 UTC
-Canales con guía: 637 de 968  |  Programas: 38784
+Generado: 2026-12-21 12:57 UTC
+Canales con guía: 637 de 968  |  Programas: 43927
 
 == CON GUÍA (tu canal -> ID para XUI  <=  canal de la fuente [cómo]) ==
 5 STARMAX -> 5.STARMAX.epg  <=  5.StarMAX.HD.East.us2 (US2) [nombre]
@@ -35,7 +35,7 @@ ABC WKRN - Tennessee -> ABC.WKRN.Tennessee.epg  <=  WKRN-DT.us_locals1 (US_LOCAL
 ABC WMUR - Boston -> ABC.WMUR.Boston.epg  <=  WMUR-DT.us_locals1 (US_LOCALS1) [indicativo WMUR]
 ABC WPLG MIAMI -> ABC.WPLG.MIAMI.epg  <=  WPLG-DT.us_locals1 (US_LOCALS1) [indicativo WPLG]
 ABC WSB 2 Atlanta -> ABC.WSB.2.Atlanta.epg  <=  WSB-DT.us_locals1 (US_LOCALS1) [indicativo WSB]
-ABC WSOC 9 Charlotte -> ABC.WSOC.9.Charlotte.epg  <=  WSOC-DT.us_locals1 (US_LOCALS1) [indicativo WSOC]
+ABC WSOC 9 Charlotte -> ABC.WSOC.9.Charlotte.epg  <=  WSOC-LD.us_locals1 (US_LOCALS1) [indicativo WSOC]
 ABC WSYX Columbus -> ABC.WSYX.Columbus.epg  <=  WSYX-DT.us_locals1 (US_LOCALS1) [indicativo WSYX]
 ACC Network -> ACC.Network.epg  <=  ACC.Network.us2 (US2) [exacto]
 ACCUWEATHER -> ACCUWEATHER.epg  <=  AccuWeather.HD.us2 (US2) [nombre]
@@ -259,7 +259,7 @@ FOX BUSSINES -> FOX.BUSSINES.epg  <=  Fox.Business.HD.us2 (US2) [parecido a 'fox
 FOX DEPORTES -> FOX.DEPORTES.epg  <=  Canal.Fox.Deportes.sv (SV1) [exacto]
 FOX KECY - Yuma Az -> FOX.KECY.Yuma.Az.epg  <=  KECY-DT.us_locals1 (US_LOCALS1) [indicativo KECY]
 FOX KFXV-TV - McAllen -> FOX.KFXV.TV.McAllen.epg  <=  KFXV-DT.us_locals1 (US_LOCALS1) [indicativo KFXV]
-FOX KTVU San Francisco -> FOX.KTVU.San.Francisco.epg  <=  KTVU-LD.us_locals1 (US_LOCALS1) [indicativo KTVU]
+FOX KTVU San Francisco -> FOX.KTVU.San.Francisco.epg  <=  KTVU-DT.us_locals1 (US_LOCALS1) [indicativo KTVU]
 FOX NEWS -> FOX.NEWS.epg  <=  Canal.Fox.News.mx (MX1) [exacto]
 FOX SOCCER PLUS -> FOX.SOCCER.PLUS.epg  <=  Fox.Soccer.Plus.HD.us2 (US2) [nombre]
 FOX SPORTS 1 ARG -> FOX.SPORTS.1.ARG.epg  <=  Canal.Fox.Sports.(México).mx (MX1) [nombre]
@@ -519,7 +519,7 @@ TELEMUNDO 33 SACRAMENTO -> TELEMUNDO.33.SACRAMENTO.epg  <=  KCSO-LD.us_locals1 (
 TELEMUNDO 39 DALLAS -> TELEMUNDO.39.DALLAS.epg  <=  KXTX-DT.us_locals1 (US_LOCALS1) [alias]
 TELEMUNDO 39 LAS VEGAS -> TELEMUNDO.39.LAS.VEGAS.epg  <=  KBLR-DT.us_locals1 (US_LOCALS1) [alias]
 TELEMUNDO 39 PHOENIX -> TELEMUNDO.39.PHOENIX.epg  <=  KTAZ-DT.us_locals1 (US_LOCALS1) [alias]
-TELEMUNDO 40 RIO GRANDE -> TELEMUNDO.40.RIO.GRANDE.epg  <=  KTLM-DT.us_locals1 (US_LOCALS1) [alias]
+TELEMUNDO 40 RIO GRANDE -> TELEMUNDO.40.RIO.GRANDE.epg  <=  KTLM-LD.us_locals1 (US_LOCALS1) [alias]
 TELEMUNDO 40 TUCSON -> TELEMUNDO.40.TUCSON.epg  <=  KHRR-DT.us_locals1 (US_LOCALS1) [alias]
 TELEMUNDO 44 CHICAGO -> TELEMUNDO.44.CHICAGO.epg  <=  WSNS-DT.us_locals1 (US_LOCALS1) [alias]
 TELEMUNDO 44 WASHINTON -> TELEMUNDO.44.WASHINTON.epg  <=  WZDC-CD.us_locals1 (US_LOCALS1) [alias]
@@ -596,7 +596,7 @@ UNIVERSAL TV -> UNIVERSAL.TV.epg  <=  Canal.Universal.TV.(México).mx (MX1) [nom
 UNIVERSO -> UNIVERSO.epg  <=  Canal.Universo.sv (SV1) [exacto]
 UNIVISION ATLANTA -> UNIVISION.ATLANTA.epg  <=  WUVG-LD.us_locals1 (US_LOCALS1) [alias]
 UNIVISION CHICAGO -> UNIVISION.CHICAGO.epg  <=  WGBO-DT.us_locals1 (US_LOCALS1) [alias]
-UNIVISION DALLAS -> UNIVISION.DALLAS.epg  <=  KUVN-CD.us_locals1 (US_LOCALS1) [alias]
+UNIVISION DALLAS -> UNIVISION.DALLAS.epg  <=  KUVN-DT.us_locals1 (US_LOCALS1) [alias]
 UNIVISION HOUSTON -> UNIVISION.HOUSTON.epg  <=  KXLN-DT.us_locals1 (US_LOCALS1) [alias]
 UNIVISION LOS ANGELES -> UNIVISION.LOS.ANGELES.epg  <=  KMEX-DT.us_locals1 (US_LOCALS1) [alias]
 UNIVISION MCALLEN TX -> UNIVISION.MCALLEN.TX.epg  <=  KNVO-DT.us_locals1 (US_LOCALS1) [alias]
@@ -604,7 +604,7 @@ UNIVISION MIAMI -> UNIVISION.MIAMI.epg  <=  WLTV-DT.us_locals1 (US_LOCALS1) [ali
 UNIVISION NASHVILLE -> UNIVISION.NASHVILLE.epg  <=  Univision.Network.HD.us2 (US2) [alias]
 UNIVISION NEW YORK -> UNIVISION.NEW.YORK.epg  <=  WXTV-DT.us_locals1 (US_LOCALS1) [alias]
 UNIVISION PHILADELPHIA -> UNIVISION.PHILADELPHIA.epg  <=  WUVP-DT.us_locals1 (US_LOCALS1) [alias]
-UNIVISION PHOENIX -> UNIVISION.PHOENIX.epg  <=  KTVW-CD.us_locals1 (US_LOCALS1) [alias]
+UNIVISION PHOENIX -> UNIVISION.PHOENIX.epg  <=  KTVW-DT.us_locals1 (US_LOCALS1) [alias]
 UNIVISION PUERTO RICO -> UNIVISION.PUERTO.RICO.epg  <=  WLII-DT.us_locals1 (US_LOCALS1) [alias]
 UNIVISION RALEIGH -> UNIVISION.RALEIGH.epg  <=  WUVC-DT.us_locals1 (US_LOCALS1) [alias]
 UNIVISION SACRAMENTO -> UNIVISION.SACRAMENTO.epg  <=  KUVS-DT.us_locals1 (US_LOCALS1) [alias]
