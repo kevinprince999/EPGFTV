@@ -1,5 +1,5 @@
-Generado: 2026-12-29 01:05 UTC
-Canales con guía: 633 de 968  |  Programas: 45981
+Generado: 2026-12-29 13:30 UTC
+Canales con guía: 630 de 968  |  Programas: 44503
 
 == CON GUÍA (tu canal -> ID para XUI  <=  canal de la fuente [cómo]) ==
 5 STARMAX -> 5.STARMAX.epg  <=  5.StarMAX.HD.East.us2 (US2) [nombre]
@@ -72,6 +72,7 @@ BEIN SPORTS Ñ -> BEIN.SPORTS.N.epg  <=  beIN.Sports.En.Español.HD.us2 (US2) [a
 BET -> BET.epg  <=  BET.HD.us2 (US2) [nombre]
 BET HER -> BET.HER.epg  <=  BET.Her.us2 (US2) [exacto]
 BET JAMS -> BET.JAMS.epg  <=  Canal.BET.Jams.sv (SV1) [exacto]
+BETHEL TV -> BETHEL.TV.epg  <=  BETHEL.pe (PE1) [nombre]
 BOOMERANG -> BOOMERANG.epg  <=  Boomerang.us2 (US2) [exacto]
 BRAVO -> BRAVO.epg  <=  Bravo.HD.us2 (US2) [nombre]
 BTN -> BTN.epg  <=  Big.Ten.Network.HD.us2 (US2) [alias]
@@ -147,7 +148,7 @@ CITYTV -> CITYTV.epg  <=  CityTv.ca2 (CA2) [exacto]
 CIUDAD MAGAZINE -> CIUDAD.MAGAZINE.epg  <=  CIUDAD.MAGAZINE..uy (UY1) [exacto]
 CLAN -> CLAN.epg  <=  Clan.TVE.es (ES1) [alias]
 CMT -> CMT.epg  <=  CMT.HD.us2 (US2) [nombre]
-CNBC -> CNBC.epg  <=  CNBC.HD.us2 (US2) [nombre]
+CNBC -> CNBC.epg  <=  CNBC.pe (PE1) [exacto]
 CNBC World -> CNBC.World.epg  <=  CNBC.World.us2 (US2) [exacto]
 CNN -> CNN.epg  <=  Canal.CNN.Internacional.mx (MX1) [nombre]
 CNN INTERNACIONAL -> CNN.INTERNACIONAL.epg  <=  Canal.CNN.Internacional.mx (MX1) [exacto]
@@ -191,7 +192,7 @@ DISNEY CHANNEL -> DISNEY.CHANNEL.epg  <=  Canal.Disney.Channel.(México).mx (MX1
 DISNEY JR -> DISNEY.JR.epg  <=  DISNEY.JR..uy (UY1) [exacto]
 DISNEY XD -> DISNEY.XD.epg  <=  Disney.XD.HD.us2 (US2) [nombre]
 DISTRITO COMEDIA -> DISTRITO.COMEDIA.epg  <=  Canal.Distrito.Comedia.mx (MX1) [exacto]
-DREAMWORKS -> DREAMWORKS.epg  <=  DreamWorks.es (ES1) [exacto]
+DREAMWORKS -> DREAMWORKS.epg  <=  DREAMWORKS.pe (PE1) [exacto]
 DW -> DW.epg  <=  Canal.DW.(Latinoamérica).mx (MX1) [alias]
 Discovery Family -> Discovery.Family.epg  <=  Discovery.Family.Channel.HD.us2 (US2) [nombre]
 Discovery Life -> Discovery.Life.epg  <=  Discovery.Life.Channel.us2 (US2) [nombre]
@@ -281,7 +282,6 @@ FS2 -> FS2.epg  <=  FS2.HD.us2 (US2) [nombre]
 FUBO SPORTS -> FUBO.SPORTS.epg  <=  USAJ2200023Z0 (SamsungTVPlus/us) [nombre]
 FUTV -> FUTV.epg  <=  Canal.FUTV.sv (SV1) [exacto]
 FX -> FX.epg  <=  FX.co (CO1) [exacto]
-FXM -> FXM.epg  <=  FXM.(FX.Movie).pe (PE1) [alias]
 FXX -> FXX.epg  <=  FXX.HD.us2 (US2) [nombre]
 FYI -> FYI.epg  <=  FYI.Channel.HD.us2 (US2) [nombre]
 Fanduel TV -> Fanduel.TV.epg  <=  FanDuel.TV.us (FANDUEL1) [exacto]
@@ -353,9 +353,9 @@ LA RED -> LA.RED.epg  <=  LA.RED.uy (UY1) [exacto]
 LAS ESTRELLAS -> LAS.ESTRELLAS.epg  <=  Canal.2.de.México.(Canal.Las.Estrellas.-.XEW).mx (MX1) [alias]
 LAS ESTRELLAS -1 HRS -> LAS.ESTRELLAS.1.HRS.epg  <=  Canal.2.de.México.(Canal.Las.Estrellas.-.XEW).mx (MX1) [alias, +1 h]
 LAS ESTRELLAS -2 HRS -> LAS.ESTRELLAS.2.HRS.epg  <=  Canal.2.de.México.(Canal.Las.Estrellas.-.XEW).mx (MX1) [alias, +2 h]
-LATINA -> LATINA.epg  <=  LATINA.(Latina).pe (PE1) [alias]
 LIFETIME -> LIFETIME.epg  <=  Canal.Lifetime.(México).mx (MX1) [nombre]
 LIFETIME MOVIES -> LIFETIME.MOVIES.epg  <=  LMN.HD.us2 (US2) [alias]
+LIGA 1 MAX -> LIGA.1.MAX.epg  <=  LIGA.1.MAX.pe (PE1) [exacto]
 LN+ -> LN.Plus.epg  <=  LN+..uy (UY1) [exacto]
 LOVE NATURE -> LOVE.NATURE.epg  <=  Love.Nature.co (CO1) [exacto]
 MARIA VISION -> MARIA.VISION.epg  <=  Canal.María.Visión.mx (MX1) [exacto]
@@ -382,8 +382,6 @@ Marquee Sports Network -> Marquee.Sports.Network.epg  <=  Marquee.Sports.Network
 Monumental Sports Network -> Monumental.Sports.Network.epg  <=  Monumental.Sports.Network.HD.us2 (US2) [nombre]
 NASCAR -> NASCAR.epg  <=  NASCAR.Channel.us2 (US2) [nombre]
 NAT GEO -> NAT.GEO.epg  <=  NAT.GEO.co (CO1) [exacto]
-NAT GEO WILD -> NAT.GEO.WILD.epg  <=  NAT.GEO.WILD.HD.(NatGeoWild).pe (PE1) [alias]
-NATGEO WILD -> NATGEO.WILD.epg  <=  NAT.GEO.WILD.HD.(NatGeoWild).pe (PE1) [alias]
 NBA TV -> NBA.TV.epg  <=  NBA.TV.HD.us2 (US2) [nombre]
 NBC - WAGT Augusta GA -> NBC.WAGT.Augusta.GA.epg  <=  WAGT-CD.us_locals1 (US_LOCALS1) [indicativo WAGT]
 NBC 10 Philadelphia -> NBC.10.Philadelphia.epg  <=  WCAU-DT.us_locals1 (US_LOCALS1) [alias]
@@ -437,12 +435,12 @@ OWN -> OWN.epg  <=  Oprah.Winfrey.Network.HD.us2 (US2) [alias]
 Outside TV -> Outside.TV.epg  <=  Outside.Television.HD.us2 (US2) [nombre]
 Oxygen -> Oxygen.epg  <=  Oxygen.True.Crime.HD.us2 (US2) [alias]
 PAKA PAKA -> PAKA.PAKA.epg  <=  Canal.Pakapaka.ar (AR1) [alias]
-PANAMERICANA -> PANAMERICANA.epg  <=  Canal.Panamericana.Televisión.sv (SV1) [nombre]
+PANAMERICANA -> PANAMERICANA.epg  <=  Panamericana.HD.pe (PE1) [nombre]
 PARAGUAY TV -> PARAGUAY.TV.epg  <=  Canal.Paraguay.TV.sv (SV1) [exacto]
 PARAMOUNT US -> PARAMOUNT.US.epg  <=  Canal.Paramount.Channel.(México).mx (MX1) [nombre]
 PARAVISION -> PARAVISION.epg  <=  Canal.Paravisión.ar (AR1) [exacto]
 PASIONES -> PASIONES.epg  <=  PASIONES.co (CO1) [exacto]
-PLIM PLIM TV -> PLIM.PLIM.TV.epg  <=  PLIM.PLIM..uy (UY1) [nombre]
+PLIM PLIM TV -> PLIM.PLIM.TV.epg  <=  PLIM.PLIM.HD.pe (PE1) [nombre]
 POPCORN CENTRAL -> POPCORN.CENTRAL.epg  <=  MX2000200K (SamsungTVPlus/mx) [exacto]
 PX SPORTS -> PX.SPORTS.epg  <=  Canal.PX.Sports.mx (MX1) [exacto]
 RACER NETWORK -> RACER.NETWORK.epg  <=  RACER.Network.HD.us2 (US2) [nombre]
@@ -457,7 +455,6 @@ RECORD TV -> RECORD.TV.epg  <=  RECORD..uy (UY1) [nombre]
 REDBULL TV -> REDBULL.TV.epg  <=  c5e8a74546771de365652cd053f73351 (Roku/all) [alias]
 RFD-TV -> RFD.TV.epg  <=  RFD.TV.HD.us2 (US2) [nombre]
 RPC -> RPC.epg  <=  Canal.4.de.Panamá.(RPC.TV).pa (PA1) [alias]
-RPP -> RPP.epg  <=  RPP.TV.(RPP.TV).pe (PE1) [alias]
 RTS -> RTS.epg  <=  Canal.RTS.ec (EC1) [exacto]
 Recipe.TV -> Recipe.TV.epg  <=  Recipe.TV.HD.us2 (US2) [nombre]
 Revolt -> Revolt.epg  <=  Revolt.HD.us2 (US2) [nombre]
@@ -556,7 +553,6 @@ TNT SERIES -> TNT.SERIES.epg  <=  Canal.TNT.Series.(México).mx (MX1) [nombre]
 TOONCAST -> TOONCAST.epg  <=  Canal.Tooncast.mx (MX1) [exacto]
 TRAVEL CHANNEL -> TRAVEL.CHANNEL.epg  <=  The.Travel.Channel.HD.us2 (US2) [alias]
 TRECE -> TRECE.epg  <=  Canal.Trece.co (CO1) [exacto]
-TRU TV -> TRU.TV.epg  <=  TRU.TV.(Tru.TV).pe (PE1) [alias]
 TUDN -> TUDN.epg  <=  Canal.TUDN.(México).mx (MX1) [nombre]
 TUDN MX -> TUDN.MX.epg  <=  Canal.TUDN.(México).mx (MX1) [nombre]
 TUDN US -> TUDN.US.epg  <=  Canal.TUDN.(México).mx (MX1) [nombre]
@@ -616,6 +612,7 @@ VEVO LATINO -> VEVO.LATINO.epg  <=  Vevo.Latino.us2 (US2) [exacto]
 VEVO R&B -> VEVO.R.B.epg  <=  Vevo.R.andB.us2 (US2) [exacto]
 VEVO ROCK -> VEVO.ROCK.epg  <=  Vevo.Rock.us2 (US2) [exacto]
 VH1 -> VH1.epg  <=  VH1.HD.us2 (US2) [nombre]
+VIA X ESPORTS -> VIA.X.ESPORTS.epg  <=  VIA.X.ESPORTS.HD.pe (PE1) [nombre]
 VICE -> VICE.epg  <=  Vice.us2 (US2) [exacto]
 VIDEO ROLA -> VIDEO.ROLA.epg  <=  Canal.Video.Rola.sv (SV1) [exacto]
 VISION TV -> VISION.TV.epg  <=  Vision.TV.ca2 (CA2) [exacto]
@@ -636,7 +633,7 @@ WIPR -> WIPR.epg  <=  Canal.6.de.Puerto.Rico.(WIPR-TV).sv (SV1) [indicativo WIPR
 World Billiards -> World.Billiards.epg  <=  plex.tv.World.Billiards.TV.plex (PLEX1) [nombre]
 YES Network -> YES.Network.epg  <=  Yes.Network.us2 (US2) [exacto]
 
-== SIN GUÍA (335) ==
+== SIN GUÍA (338) ==
 8 La Marina TV
 88 STEREO
 A+ GUATE
@@ -654,7 +651,6 @@ AZTECA HONDURAS
 Alacantí TV
 Alcarria TV
 AxarquiaTV
-BETHEL TV
 BOLIVIA TV
 BOLIVISION
 BR | PREMIERE SPORTS 1
@@ -766,6 +762,7 @@ FOX South Carolina
 FOX Utah
 FREETV FAMILIA
 FUT TV
+FXM
 Fubo Sports Network 2
 GIGAVISION
 GLOBAL
@@ -780,9 +777,9 @@ JALISCO TV
 LA TELE
 LA VOZ DE MARIA
 LATIN AMERICAN SPORTS
+LATINA
 LGD TELEVISION
 LIGA 1
-LIGA 1 MAX
 LIMON TV
 LTV
 LUNA TV
@@ -819,6 +816,8 @@ NACION DEPORTES 1
 NACION DEPORTES 2
 NACION DEPORTES 3
 NACION DEPORTES PREMIUM
+NAT GEO WILD
+NATGEO WILD
 NBC 23 - McAllen
 NBC Florida Pensacola
 NBC Rhode Island
@@ -862,6 +861,7 @@ RETROX TV
 RHEMA TV
 ROMANA TV
 ROTV Valencia
+RPP
 RT NOTICIAS
 RTP BOLIVIA
 RTQ QUERETARO
@@ -919,6 +919,7 @@ TNT SPORTS PREMIUM ARG
 TNU CANAL 5
 TODO DEPORTES
 TRT
+TRU TV
 TSI
 TSV+
 TV +
@@ -961,7 +962,6 @@ URBANO TV
 Une Vinalopó
 VH1 CLASICS
 VIA TELEVISION
-VIA X ESPORTS
 VM LATINO
 VOLVER
 VOZ DE MARIA
