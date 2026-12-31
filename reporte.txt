@@ -1,5 +1,5 @@
-Generado: 2026-12-30 22:46 UTC
-Canales con guía: 625 de 968  |  Programas: 42583
+Generado: 2026-12-31 13:04 UTC
+Canales con guía: 626 de 968  |  Programas: 44022
 
 == CON GUÍA (tu canal -> ID para XUI  <=  canal de la fuente [cómo]) ==
 5 STARMAX -> 5.STARMAX.epg  <=  5.StarMAX.HD.East.us2 (US2) [nombre]
@@ -468,6 +468,7 @@ SPORTSMAN CHANNEL -> SPORTSMAN.CHANNEL.epg  <=  Sportsman.Channel.us2 (US2) [exa
 STAR CHANNEL -> STAR.CHANNEL.epg  <=  Canal.Star.Channel.(México).mx (MX1) [nombre]
 STAR TVE -> STAR.TVE.epg  <=  Star.TVE.HD.co (CO1) [nombre]
 STINGRAY CLASSIC ROCK -> STINGRAY.CLASSIC.ROCK.epg  <=  Stingray.Classic.Rock.ca2 (CA2) [exacto]
+STINGRAY GREATEST HITS -> STINGRAY.GREATEST.HITS.epg  <=  USBD3500022DN (SamsungTVPlus/us) [exacto]
 STINGRAY HIT LIST -> STINGRAY.HIT.LIST.epg  <=  Stingray.Hit.List.ca2 (CA2) [exacto]
 STINGRAY HITS -> STINGRAY.HITS.epg  <=  Stingray.Hits!.ca2 (CA2) [exacto]
 STINGRAY KARAOKE -> STINGRAY.KARAOKE.epg  <=  plex.tv.Stingray.Karaoke.plex (PLEX1) [exacto]
@@ -628,7 +629,7 @@ WIPR -> WIPR.epg  <=  Canal.6.de.Puerto.Rico.(WIPR-TV).sv (SV1) [indicativo WIPR
 World Billiards -> World.Billiards.epg  <=  plex.tv.World.Billiards.TV.plex (PLEX1) [nombre]
 YES Network -> YES.Network.epg  <=  Yes.Network.us2 (US2) [exacto]
 
-== SIN GUÍA (343) ==
+== SIN GUÍA (342) ==
 8 La Marina TV
 88 STEREO
 A+ GUATE
@@ -879,7 +880,6 @@ SITV Q'HUBO
 SKY SPORTS 21
 SOLIDARIA TV
 SPORT TV 3
-STINGRAY GREATEST HITS
 STINGRAY HOLYDAY HITS
 STINGRAY REMENBER 80S
 STINGRAY URBAN BEAT
